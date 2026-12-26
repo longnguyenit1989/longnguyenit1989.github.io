@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Văn Toán Lý Hóa",
+    "subtitle": "Ứng dụng học tập Văn - Toán - Lý - Hóa với tuyển tập văn mẫu, thẻ công thức, bảng tuần hoàn và luyện đề trắc nghiệm",
+    "packageId": "com.longnguyenit1989.van_toan_ly_hoa",
+    "iconUrl": "https://longnguyenit1989.github.io/apps/icons/van_toan_ly_hoa.png"
+  },
+  {
+    "title": "Sách Truyện Offline",
+    "subtitle": "Đọc hàng trăm đầu sách, tiểu thuyết và truyện hay hoàn toàn miễn phí, không cần kết nối mạng",
+    "packageId": "longnguyenit1989.sachtruyenoffline",
+    "iconUrl": "https://longnguyenit1989.github.io/apps/icons/sach_truyen_offline.png"
+  },
+  {
+    "title": "Từ Điển Ngữ Pháp Anh Việt",
+    "subtitle": "Tra từ điển Anh - Việt nhanh chóng và học ngữ pháp tiếng Anh đầy đủ hoàn toàn ngoại tuyến",
+    "packageId": "tudienanhviet.offline",
+    "iconUrl": "https://longnguyenit1989.github.io/apps/icons/tu_dien_anh_viet.png"
+  }
+]

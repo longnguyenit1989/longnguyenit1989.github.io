@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Classic Books Offline",
+    "subtitle": "Free offline library — enjoy hundreds of timeless novels, short stories & world classics anytime, anywhere without internet",
+    "packageId": "longnguyenit1989.classicbooks",
+    "iconUrl": "https://longnguyenit1989.github.io/apps/icons/classic_books.png"
+  },
+  {
+    "title": "StudyHub: Formulas & Essays",
+    "subtitle": "All-in-one study companion with 120+ English essays, Math, Physics & Chemistry formulas, periodic table and practice quizzes",
+    "packageId": "com.longnguyenit1989.studyhub_formulas_essays",
+    "iconUrl": "https://longnguyenit1989.github.io/apps/icons/studyhub.png"
+  }
+]
