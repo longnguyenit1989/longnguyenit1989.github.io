@@ -26,6 +26,60 @@
       "cover": "covers/viet_nam_su_luoc.webp",
       "description": "Lịch sử · Bản Quốc ngữ 1971",
       "sizeKb": 1189
+    },
+    {
+      "id": "tam_cam",
+      "title": "Tấm Cám",
+      "author": "Truyện dân gian Việt Nam",
+      "file": "books/tam_cam.json",
+      "cover": "covers/img_pd_tam_cam.webp",
+      "description": "Truyện cổ tích dân gian",
+      "sizeKb": 18
+    },
+    {
+      "id": "su_tich_trai_dua_hau",
+      "title": "Sự tích trái dưa hấu (Mai An Tiêm)",
+      "author": "Truyện dân gian Việt Nam",
+      "file": "books/su_tich_trai_dua_hau.json",
+      "cover": "covers/img_pd_mai_an_tiem.webp",
+      "description": "Truyện cổ tích dân gian",
+      "sizeKb": 5
+    },
+    {
+      "id": "thach_sanh",
+      "title": "Thạch Sanh",
+      "author": "Khuyết danh",
+      "file": "books/thach_sanh.json",
+      "cover": "covers/img_pd_thach_sanh.webp",
+      "description": "Truyện cổ tích anh hùng",
+      "sizeKb": 11
+    },
+    {
+      "id": "son_tinh_thuy_tinh",
+      "title": "Sơn Tinh – Thủy Tinh",
+      "author": "Truyện dân gian Việt Nam",
+      "file": "books/son_tinh_thuy_tinh.json",
+      "cover": "covers/img_pd_son_tinh_thuy_tinh.webp",
+      "description": "Truyền thuyết dân gian",
+      "sizeKb": 3
+    },
+    {
+      "id": "su_tich_banh_chung_banh_day",
+      "title": "Sự tích bánh chưng bánh dày",
+      "author": "Truyện dân gian Việt Nam",
+      "file": "books/su_tich_banh_chung_banh_day.json",
+      "cover": "covers/img_pd_banh_chung_banh_day.webp",
+      "description": "Truyện cổ tích dân gian",
+      "sizeKb": 4
+    },
+    {
+      "id": "thanh_giong",
+      "title": "Thánh Gióng",
+      "author": "Truyện dân gian Việt Nam",
+      "file": "books/thanh_giong.json",
+      "cover": "covers/img_pd_thanh_giong.webp",
+      "description": "Truyền thuyết anh hùng",
+      "sizeKb": 5
     }
   ]
 }
