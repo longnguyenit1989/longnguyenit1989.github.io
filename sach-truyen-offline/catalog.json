@@ -89,16 +89,6 @@
    "description": "Truyền thuyết anh hùng",
    "sizeKb": 5,
    "category": "truyen"
-  },
-  {
-   "id": "tap_dien_thuyet_phan_boi_chau",
-   "title": "Tập diễn thuyết của Phan Bội Châu",
-   "author": "Phan Bội Châu",
-   "file": "books/tap_dien_thuyet_phan_boi_chau.json",
-   "cover": "covers/tap_dien_thuyet_phan_boi_chau.webp",
-   "description": "Diễn văn",
-   "sizeKb": 52,
-   "category": "sach"
   }
  ]
 }
