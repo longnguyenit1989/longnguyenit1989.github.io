@@ -1,0 +1,31 @@
+{
+  "books": [
+    {
+      "id": "lao_hac",
+      "title": "Lão Hạc",
+      "author": "Nam Cao",
+      "file": "books/lao_hac.json",
+      "cover": "covers/lao_hac.webp",
+      "description": "Truyện ngắn · Tạp chí Đời Mới (1943)",
+      "sizeKb": 21
+    },
+    {
+      "id": "chi_pheo",
+      "title": "Chí Phèo",
+      "author": "Nam Cao",
+      "file": "books/chi_pheo.json",
+      "cover": "covers/chi_pheo.webp",
+      "description": "Truyện ngắn · Đôi lứa xứng đôi (1941)",
+      "sizeKb": 75
+    },
+    {
+      "id": "viet_nam_su_luoc",
+      "title": "Việt Nam sử lược",
+      "author": "Trần Trọng Kim",
+      "file": "books/viet_nam_su_luoc.json",
+      "cover": "covers/viet_nam_su_luoc.webp",
+      "description": "Lịch sử · Bản Quốc ngữ 1971",
+      "sizeKb": 1189
+    }
+  ]
+}
