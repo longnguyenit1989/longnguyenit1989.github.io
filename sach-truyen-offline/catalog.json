@@ -6,7 +6,7 @@
    "author": "Nam Cao",
    "file": "books/lao_hac.json",
    "cover": "covers/lao_hac.webp",
-   "description": "Truyện ngắn · Tạp chí Đời Mới (1943)",
+   "description": "Truyện ngắn của Nam Cao (1943)",
    "sizeKb": 21,
    "category": "truyen"
   },
@@ -87,6 +87,16 @@
    "file": "books/thanh_giong.json",
    "cover": "covers/img_pd_thanh_giong.webp",
    "description": "Truyền thuyết anh hùng",
+   "sizeKb": 5,
+   "category": "truyen"
+  },
+  {
+   "id": "cay_tre_tram_dot",
+   "title": "Cây tre trăm đốt",
+   "author": "Truyện dân gian Việt Nam",
+   "file": "books/cay_tre_tram_dot.json",
+   "cover": "covers/cay_tre_tram_dot.webp",
+   "description": "Truyện cổ tích dân gian · Bản kể mới",
    "sizeKb": 5,
    "category": "truyen"
   }
