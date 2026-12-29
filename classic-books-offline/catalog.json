@@ -51,16 +51,6 @@
    "category": "book"
   },
   {
-   "id": "mysterious_affair_at_styles",
-   "title": "The Mysterious Affair at Styles",
-   "author": "Agatha Christie",
-   "file": "books/mysterious_affair_at_styles.json",
-   "cover": "covers/mysterious_affair_at_styles.webp",
-   "description": "Agatha Christie's debut mystery introducing Belgian detective Hercule Poirot at Styles Court (1920).",
-   "sizeKb": 332,
-   "category": "story"
-  },
-  {
    "id": "peter_pan",
    "title": "Peter Pan",
    "author": "J. M. Barrie",
@@ -111,23 +101,13 @@
    "category": "book"
   },
   {
-   "id": "the_social_contract",
-   "title": "The Social Contract",
-   "author": "Jean-Jacques Rousseau",
-   "file": "books/the_social_contract.json",
-   "cover": "covers/the_social_contract.webp",
-   "description": "Rousseau's landmark work of political philosophy exploring freedom, legitimacy, and the general will (1762).",
-   "sizeKb": 696,
-   "category": "book"
-  },
-  {
    "id": "adventures_of_pinocchio",
    "title": "The Adventures of Pinocchio",
    "author": "Carlo Collodi",
    "file": "books/adventures_of_pinocchio.json",
    "cover": "covers/adventures_of_pinocchio.webp",
-   "description": "Carlo Collodi's classic tale of the mischievous wooden puppet who dreams of becoming a real boy (1883).",
-   "sizeKb": 221,
+   "description": "Carlo Collodi's classic tale of the mischievous wooden puppet who dreams of becoming a real boy (1883, trans. M. A. Murray 1892).",
+   "sizeKb": 234,
    "category": "story"
   }
  ]
