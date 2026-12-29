@@ -37,7 +37,7 @@
    "file": "books/the_iliad.json",
    "cover": "covers/the_iliad.webp",
    "description": "Homer's timeless epic of Achilles, Hector, and the final weeks of the Trojan War (trans. Alexander Pope).",
-   "sizeKb": 1094,
+   "sizeKb": 1117,
    "category": "book"
   },
   {
@@ -47,7 +47,7 @@
    "file": "books/the_divine_comedy.json",
    "cover": "covers/the_divine_comedy.webp",
    "description": "Dante's monumental journey through Inferno, Purgatorio, and Paradiso (trans. Henry Wadsworth Longfellow).",
-   "sizeKb": 614,
+   "sizeKb": 627,
    "category": "book"
   },
   {
@@ -97,7 +97,7 @@
    "file": "books/paradise_lost.json",
    "cover": "covers/paradise_lost.webp",
    "description": "John Milton's epic poem of the fall of Satan, the creation of Eden, and the temptation of Adam and Eve (1667).",
-   "sizeKb": 451,
+   "sizeKb": 462,
    "category": "book"
   },
   {
