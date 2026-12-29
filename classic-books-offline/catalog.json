@@ -121,16 +121,6 @@
    "category": "book"
   },
   {
-   "id": "the_metamorphosis",
-   "title": "The Metamorphosis",
-   "author": "Franz Kafka",
-   "file": "books/the_metamorphosis.json",
-   "cover": "covers/the_metamorphosis.webp",
-   "description": "Franz Kafka's haunting novella about Gregor Samsa waking one morning transformed into a giant insect (1915).",
-   "sizeKb": 118,
-   "category": "story"
-  },
-  {
    "id": "adventures_of_pinocchio",
    "title": "The Adventures of Pinocchio",
    "author": "Carlo Collodi",
