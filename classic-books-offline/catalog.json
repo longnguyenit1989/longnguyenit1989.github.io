@@ -1,0 +1,144 @@
+{
+ "books": [
+  {
+   "id": "the_wealth_of_nations",
+   "title": "The Wealth of Nations",
+   "author": "Adam Smith",
+   "file": "books/the_wealth_of_nations.json",
+   "cover": "covers/the_wealth_of_nations.webp",
+   "description": "Adam Smith's foundational treatise on free markets, division of labor, and national prosperity (1776).",
+   "sizeKb": 2176,
+   "category": "book"
+  },
+  {
+   "id": "the_republic",
+   "title": "The Republic",
+   "author": "Plato",
+   "file": "books/the_republic.json",
+   "cover": "covers/the_republic.webp",
+   "description": "Plato's Socratic dialogue on justice, the ideal state, and the allegory of the cave (trans. Benjamin Jowett).",
+   "sizeKb": 1182,
+   "category": "book"
+  },
+  {
+   "id": "the_odyssey",
+   "title": "The Odyssey",
+   "author": "Homer",
+   "file": "books/the_odyssey.json",
+   "cover": "covers/the_odyssey.webp",
+   "description": "Homer's epic poem of Odysseus's ten-year voyage home to Ithaca after the fall of Troy (trans. Samuel Butler).",
+   "sizeKb": 674,
+   "category": "book"
+  },
+  {
+   "id": "the_iliad",
+   "title": "The Iliad",
+   "author": "Homer",
+   "file": "books/the_iliad.json",
+   "cover": "covers/the_iliad.webp",
+   "description": "Homer's timeless epic of Achilles, Hector, and the final weeks of the Trojan War (trans. Alexander Pope).",
+   "sizeKb": 1094,
+   "category": "book"
+  },
+  {
+   "id": "the_divine_comedy",
+   "title": "The Divine Comedy",
+   "author": "Dante Alighieri",
+   "file": "books/the_divine_comedy.json",
+   "cover": "covers/the_divine_comedy.webp",
+   "description": "Dante's monumental journey through Inferno, Purgatorio, and Paradiso (trans. Henry Wadsworth Longfellow).",
+   "sizeKb": 611,
+   "category": "book"
+  },
+  {
+   "id": "mysterious_affair_at_styles",
+   "title": "The Mysterious Affair at Styles",
+   "author": "Agatha Christie",
+   "file": "books/mysterious_affair_at_styles.json",
+   "cover": "covers/mysterious_affair_at_styles.webp",
+   "description": "Agatha Christie's debut mystery introducing Belgian detective Hercule Poirot at Styles Court (1920).",
+   "sizeKb": 332,
+   "category": "story"
+  },
+  {
+   "id": "peter_pan",
+   "title": "Peter Pan",
+   "author": "J. M. Barrie",
+   "file": "books/peter_pan.json",
+   "cover": "covers/peter_pan.webp",
+   "description": "The beloved tale of the boy who wouldn't grow up, Wendy Darling, and their adventures in Neverland (1911).",
+   "sizeKb": 261,
+   "category": "story"
+  },
+  {
+   "id": "hunchback_of_notre_dame",
+   "title": "The Hunchback of Notre-Dame",
+   "author": "Victor Hugo",
+   "file": "books/hunchback_of_notre_dame.json",
+   "cover": "covers/hunchback_of_notre_dame.webp",
+   "description": "Victor Hugo's dramatic portrait of medieval Paris, Quasimodo the bell-ringer, and Esmeralda (1831).",
+   "sizeKb": 1061,
+   "category": "story"
+  },
+  {
+   "id": "arabian_nights",
+   "title": "The Arabian Nights",
+   "author": "Andrew Lang",
+   "file": "books/arabian_nights.json",
+   "cover": "covers/arabian_nights.webp",
+   "description": "Classic tales of Scheherazade, Aladdin, Ali Baba, and Sinbad the Sailor retold for English readers (1898).",
+   "sizeKb": 592,
+   "category": "story"
+  },
+  {
+   "id": "the_idiot",
+   "title": "The Idiot",
+   "author": "Fyodor Dostoevsky",
+   "file": "books/the_idiot.json",
+   "cover": "covers/the_idiot.webp",
+   "description": "Dostoevsky's gripping novel of the innocent Prince Myshkin navigating St. Petersburg high society (1869).",
+   "sizeKb": 1360,
+   "category": "story"
+  },
+  {
+   "id": "paradise_lost",
+   "title": "Paradise Lost",
+   "author": "John Milton",
+   "file": "books/paradise_lost.json",
+   "cover": "covers/paradise_lost.webp",
+   "description": "John Milton's epic poem of the fall of Satan, the creation of Eden, and the temptation of Adam and Eve (1667).",
+   "sizeKb": 451,
+   "category": "book"
+  },
+  {
+   "id": "the_social_contract",
+   "title": "The Social Contract",
+   "author": "Jean-Jacques Rousseau",
+   "file": "books/the_social_contract.json",
+   "cover": "covers/the_social_contract.webp",
+   "description": "Rousseau's landmark work of political philosophy exploring freedom, legitimacy, and the general will (1762).",
+   "sizeKb": 696,
+   "category": "book"
+  },
+  {
+   "id": "the_metamorphosis",
+   "title": "The Metamorphosis",
+   "author": "Franz Kafka",
+   "file": "books/the_metamorphosis.json",
+   "cover": "covers/the_metamorphosis.webp",
+   "description": "Franz Kafka's haunting novella about Gregor Samsa waking one morning transformed into a giant insect (1915).",
+   "sizeKb": 118,
+   "category": "story"
+  },
+  {
+   "id": "adventures_of_pinocchio",
+   "title": "The Adventures of Pinocchio",
+   "author": "Carlo Collodi",
+   "file": "books/adventures_of_pinocchio.json",
+   "cover": "covers/adventures_of_pinocchio.webp",
+   "description": "Carlo Collodi's classic tale of the mischievous wooden puppet who dreams of becoming a real boy (1883).",
+   "sizeKb": 220,
+   "category": "story"
+  }
+ ]
+}
