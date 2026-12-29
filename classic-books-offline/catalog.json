@@ -27,7 +27,7 @@
    "file": "books/the_odyssey.json",
    "cover": "covers/the_odyssey.webp",
    "description": "Homer's epic poem of Odysseus's ten-year voyage home to Ithaca after the fall of Troy (trans. Samuel Butler).",
-   "sizeKb": 674,
+   "sizeKb": 675,
    "category": "book"
   },
   {
@@ -47,7 +47,7 @@
    "file": "books/the_divine_comedy.json",
    "cover": "covers/the_divine_comedy.webp",
    "description": "Dante's monumental journey through Inferno, Purgatorio, and Paradiso (trans. Henry Wadsworth Longfellow).",
-   "sizeKb": 611,
+   "sizeKb": 614,
    "category": "book"
   },
   {
@@ -67,7 +67,7 @@
    "file": "books/peter_pan.json",
    "cover": "covers/peter_pan.webp",
    "description": "The beloved tale of the boy who wouldn't grow up, Wendy Darling, and their adventures in Neverland (1911).",
-   "sizeKb": 261,
+   "sizeKb": 262,
    "category": "story"
   },
   {
@@ -77,7 +77,7 @@
    "file": "books/hunchback_of_notre_dame.json",
    "cover": "covers/hunchback_of_notre_dame.webp",
    "description": "Victor Hugo's dramatic portrait of medieval Paris, Quasimodo the bell-ringer, and Esmeralda (1831).",
-   "sizeKb": 1061,
+   "sizeKb": 1063,
    "category": "story"
   },
   {
@@ -87,7 +87,7 @@
    "file": "books/arabian_nights.json",
    "cover": "covers/arabian_nights.webp",
    "description": "Classic tales of Scheherazade, Aladdin, Ali Baba, and Sinbad the Sailor retold for English readers (1898).",
-   "sizeKb": 592,
+   "sizeKb": 593,
    "category": "story"
   },
   {
@@ -127,7 +127,7 @@
    "file": "books/adventures_of_pinocchio.json",
    "cover": "covers/adventures_of_pinocchio.webp",
    "description": "Carlo Collodi's classic tale of the mischievous wooden puppet who dreams of becoming a real boy (1883).",
-   "sizeKb": 220,
+   "sizeKb": 221,
    "category": "story"
   }
  ]
