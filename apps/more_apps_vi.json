@@ -16,5 +16,11 @@
     "subtitle": "Tra từ điển Anh - Việt nhanh chóng và học ngữ pháp tiếng Anh đầy đủ hoàn toàn ngoại tuyến",
     "packageId": "tudienanhviet.offline",
     "iconUrl": "https://longnguyenit1989.github.io/apps/icons/tu_dien_anh_viet.png"
+  },
+  {
+    "title": "Từ Điển Ngữ Pháp Việt Nhật",
+    "subtitle": "Từ điển Nhật - Việt 201.400+ từ offline, 2.387 Kanji, 80 ngữ pháp JLPT, 40 phỏng vấn, 40 hội thoại và 6 trò chơi",
+    "packageId": "com.longnguyenit1989.tudienvietnhat",
+    "iconUrl": "https://longnguyenit1989.github.io/apps/icons/tu_dien_viet_nhat.png"
   }
 ]
